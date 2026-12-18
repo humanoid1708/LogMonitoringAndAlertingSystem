@@ -1,0 +1,1512 @@
+{
+  "rules": {
+    "precision": 0.8173913043478261,
+    "recall": 0.3533834586466165,
+    "f1": 0.4934383202099737,
+    "tp": 94,
+    "fp": 21,
+    "fn": 172,
+    "incident_recall": 0.6111111111111112,
+    "mean_delay_min": 2.272727272727273,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 0.0,
+      "latency_spike": 0.0,
+      "silence": 1.0,
+      "traffic_surge": 0.6666666666666666
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": false,
+        "delay_min": null
+      }
+    ],
+    "false_alarms_per_day": 1.0006949270326615,
+    "root_cause_accuracy": 1.0,
+    "cascade_root_cause_accuracy": 1.0,
+    "incidents_matched": 11,
+    "predicted_incidents": 12
+  },
+  "zscore": {
+    "precision": 0.9878048780487805,
+    "recall": 0.6090225563909775,
+    "f1": 0.7534883720930233,
+    "tp": 162,
+    "fp": 2,
+    "fn": 104,
+    "incident_recall": 0.9444444444444444,
+    "mean_delay_min": 2.4705882352941178,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 0.6666666666666666,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 7.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 10.0
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 7.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      }
+    ],
+    "false_alarms_per_day": 1.0006949270326615,
+    "root_cause_accuracy": 0.9411764705882353,
+    "cascade_root_cause_accuracy": 0.6666666666666666,
+    "incidents_matched": 17,
+    "predicted_incidents": 20
+  },
+  "iforest": {
+    "precision": 1.0,
+    "recall": 0.41353383458646614,
+    "f1": 0.5851063829787234,
+    "tp": 110,
+    "fp": 0,
+    "fn": 156,
+    "incident_recall": 0.8888888888888888,
+    "mean_delay_min": 3.375,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 0.6666666666666666,
+      "latency_spike": 1.0,
+      "silence": 0.6666666666666666,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 13.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": true,
+        "delay_min": 20.0
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 2.0
+      }
+    ],
+    "false_alarms_per_day": 0.0,
+    "root_cause_accuracy": 1.0,
+    "cascade_root_cause_accuracy": 1.0,
+    "incidents_matched": 16,
+    "predicted_incidents": 17
+  },
+  "lstm": {
+    "precision": 0.8603351955307262,
+    "recall": 0.5789473684210527,
+    "f1": 0.6921348314606741,
+    "tp": 154,
+    "fp": 25,
+    "fn": 112,
+    "incident_recall": 0.9444444444444444,
+    "mean_delay_min": 3.9411764705882355,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 1.0,
+      "latency_spike": 1.0,
+      "silence": 0.6666666666666666,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 11.0
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 9.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": true,
+        "delay_min": 22.0
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 5.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      }
+    ],
+    "false_alarms_per_day": 7.004864489228631,
+    "root_cause_accuracy": 0.9411764705882353,
+    "cascade_root_cause_accuracy": 0.6666666666666666,
+    "incidents_matched": 17,
+    "predicted_incidents": 22
+  },
+  "rules+zscore": {
+    "precision": 0.8883495145631068,
+    "recall": 0.6879699248120301,
+    "f1": 0.7754237288135594,
+    "tp": 183,
+    "fp": 23,
+    "fn": 83,
+    "incident_recall": 0.9444444444444444,
+    "mean_delay_min": 2.1176470588235294,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 0.6666666666666666,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 10.0
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 7.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      }
+    ],
+    "false_alarms_per_day": 2.001389854065323,
+    "root_cause_accuracy": 0.9411764705882353,
+    "cascade_root_cause_accuracy": 0.6666666666666666,
+    "incidents_matched": 17,
+    "predicted_incidents": 21
+  },
+  "rules+iforest": {
+    "precision": 0.8719512195121951,
+    "recall": 0.5375939849624061,
+    "f1": 0.6651162790697674,
+    "tp": 143,
+    "fp": 21,
+    "fn": 123,
+    "incident_recall": 0.9444444444444444,
+    "mean_delay_min": 3.235294117647059,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 0.6666666666666666,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 13.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": true,
+        "delay_min": 20.0
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 2.0
+      }
+    ],
+    "false_alarms_per_day": 1.0006949270326615,
+    "root_cause_accuracy": 1.0,
+    "cascade_root_cause_accuracy": 1.0,
+    "incidents_matched": 17,
+    "predicted_incidents": 19
+  },
+  "rules+lstm": {
+    "precision": 0.8264840182648402,
+    "recall": 0.6804511278195489,
+    "f1": 0.7463917525773197,
+    "tp": 181,
+    "fp": 38,
+    "fn": 85,
+    "incident_recall": 1.0,
+    "mean_delay_min": 3.5555555555555554,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 1.0,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 11.0
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 9.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": true,
+        "delay_min": 22.0
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      }
+    ],
+    "false_alarms_per_day": 8.005559416261292,
+    "root_cause_accuracy": 0.9444444444444444,
+    "cascade_root_cause_accuracy": 0.6666666666666666,
+    "incidents_matched": 18,
+    "predicted_incidents": 24
+  },
+  "rules+zscore+lstm": {
+    "precision": 0.8289473684210527,
+    "recall": 0.7105263157894737,
+    "f1": 0.7651821862348178,
+    "tp": 189,
+    "fp": 39,
+    "fn": 77,
+    "incident_recall": 1.0,
+    "mean_delay_min": 3.2222222222222223,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 1.0,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 10.0
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 7.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": true,
+        "delay_min": 22.0
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      }
+    ],
+    "false_alarms_per_day": 9.006254343293953,
+    "root_cause_accuracy": 0.9444444444444444,
+    "cascade_root_cause_accuracy": 0.6666666666666666,
+    "incidents_matched": 18,
+    "predicted_incidents": 26
+  },
+  "rules+iforest+lstm": {
+    "precision": 0.8303571428571429,
+    "recall": 0.6992481203007519,
+    "f1": 0.7591836734693878,
+    "tp": 186,
+    "fp": 38,
+    "fn": 80,
+    "incident_recall": 1.0,
+    "mean_delay_min": 3.2222222222222223,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 1.0,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 11.0
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 9.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": true,
+        "delay_min": 20.0
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 3.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 1.0
+      }
+    ],
+    "false_alarms_per_day": 8.005559416261292,
+    "root_cause_accuracy": 1.0,
+    "cascade_root_cause_accuracy": 1.0,
+    "incidents_matched": 18,
+    "predicted_incidents": 24
+  },
+  "vote2": {
+    "precision": 0.9389312977099237,
+    "recall": 0.462406015037594,
+    "f1": 0.6196473551637279,
+    "tp": 123,
+    "fp": 8,
+    "fn": 143,
+    "incident_recall": 0.8888888888888888,
+    "mean_delay_min": 2.75,
+    "recall_by_type": {
+      "cascade": 1.0,
+      "error_burst": 1.0,
+      "latency_drift": 0.3333333333333333,
+      "latency_spike": 1.0,
+      "silence": 1.0,
+      "traffic_surge": 1.0
+    },
+    "per_incident": [
+      {
+        "id": "INC-001",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-002",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-003",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-004",
+        "type": "latency_drift",
+        "root": "AuthService",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-005",
+        "type": "traffic_surge",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-006",
+        "type": "latency_drift",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 13.0
+      },
+      {
+        "id": "INC-007",
+        "type": "silence",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-008",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-009",
+        "type": "latency_drift",
+        "root": "DatabaseClient",
+        "detected": false,
+        "delay_min": null
+      },
+      {
+        "id": "INC-010",
+        "type": "latency_spike",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-011",
+        "type": "error_burst",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 4.0
+      },
+      {
+        "id": "INC-012",
+        "type": "traffic_surge",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-013",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-014",
+        "type": "latency_spike",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-015",
+        "type": "error_burst",
+        "root": "OrderService",
+        "detected": true,
+        "delay_min": 1.0
+      },
+      {
+        "id": "INC-016",
+        "type": "silence",
+        "root": "PaymentService",
+        "detected": true,
+        "delay_min": 5.0
+      },
+      {
+        "id": "INC-017",
+        "type": "cascade",
+        "root": "InventoryService",
+        "detected": true,
+        "delay_min": 2.0
+      },
+      {
+        "id": "INC-018",
+        "type": "traffic_surge",
+        "root": "AuthService",
+        "detected": true,
+        "delay_min": 2.0
+      }
+    ],
+    "false_alarms_per_day": 0.0,
+    "root_cause_accuracy": 0.9375,
+    "cascade_root_cause_accuracy": 0.6666666666666666,
+    "incidents_matched": 16,
+    "predicted_incidents": 17
+  }
+}
